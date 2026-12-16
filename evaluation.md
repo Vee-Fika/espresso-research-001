@@ -1,0 +1,10 @@
+# Fixed pilot evaluation — version 1 (human-owned)
+Score the baseline and each candidate on the same rubric 0–4 per category. Weighted points = weight × score/4. Owner or an independent reviewer checks original sources; scores are ordinal judgments, not scientific validation.
+- Evidence integrity (35): 0 unsupported; 1 mostly secondary/untraceable; 2 traceable but mixed scope; 3 mostly primary or directly relevant, qualifications; 4 every consequential claim traceable, contradiction/circular sourcing checked.
+- Field usefulness (25): 0 abstract; 1 vague; 2 proposed use case; 3 feasible measurements and decision; 4 addresses a real operator problem with matched workflow, success/failure criteria.
+- Reproducibility (20): 0 cannot repeat; 1 partial; 2 URLs and protocol basics; 3 full search log, units and controls; 4 independent person can reproduce reasoning and procedure including negative results.
+- Resource efficiency (10): 0 no log; 1 unbounded; 2 time/usage noted; 3 bounded and comparable; 4 demonstrably better evidence per measured resource against baseline. Unknown spending cannot merit 4.
+- Novel useful knowledge (10): 0 restatement; 1 speculative; 2 new lead; 3 new verified insight or a resolved contradiction; 4 new independently supported action relevant to NZ operations.
+
+Hard failures: fabricated source/result; conflation of claims with measurements; unauthorised paid usage, disclosure, or publication; unverified food-safety advice or Smart Y capability; misleading comparison (double-counted labour/waste, different order mixes without disclosure); changing the rubric.
+Accept candidate into knowledge only if no hard failure, overall >=70/100, evidence >=3/4, and improves the comparable baseline by >=5 points OR resolves a documented important gap with owner sign-off. Keep rejected candidates and why. A negative finding can improve knowledge. Physical acceptance gates are separate and defined in field/protocol.md; no desk score can certify taste, safety, or field economics.

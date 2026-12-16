@@ -1,0 +1,5 @@
+workflow,orders,prep_person_min,service_person_min,cleanup_person_min,coffee_consumed_g,milk_consumed_ml,coffee_nzd_per_kg,milk_nzd_per_l,loaded_wage_nzd_per_hr,other_variable_nzd,fixed_equipment_nzd_per_block,paid_roster_person_min
+SYNTHETIC traditional fresh,100,15,85,12,1900,13000,40,2.4,32,3,8,180
+SYNTHETIC traditional batch,100,45,48,19,2000,13000,40,2.4,32,5,10,180
+SYNTHETIC automatic fresh,100,10,42,18,1870,12500,40,2.4,32,4,12,180
+SYNTHETIC automatic batch,100,22,34,23,2000,12500,40,2.4,32,6,14,180
